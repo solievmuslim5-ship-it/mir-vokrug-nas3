@@ -1,0 +1,10 @@
+{
+  "name": "design-3-map-dashboard-full",
+  "version": "1.0.0",
+  "description": "Сайт школьного туристического клуба «Мир вокруг нас»",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
